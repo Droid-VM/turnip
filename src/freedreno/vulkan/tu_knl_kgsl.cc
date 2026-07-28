@@ -493,6 +493,11 @@ kgsl_sparse_vma_init(struct tu_device *dev,
       .base = base,
    };
 
+   /* Sparse VMAs must join the dump-bo tracking like every other BO;
+    * without this dump_bo_list_idx is left 0 (not ~0) and tu_dump_bo_del
+    * dereferences an empty dump_bo_list on free (crash on world-gen). */
+   tu_dump_bo_init(dev, bo);
+
    if (flags & TU_SPARSE_VMA_REPLAYABLE) {
       VkResult result = kgsl_bo_user_map(dev, bo, client_iova);
       if (result != VK_SUCCESS)
