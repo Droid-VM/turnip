@@ -1,1 +1,1 @@
-#define TUGEN8_DRV_VERSION "unknown"
+#define TUGEN8_DRV_VERSION ""

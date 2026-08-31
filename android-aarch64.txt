@@ -1,0 +1,14 @@
+[binaries]
+ar = '/root/gitrs/DroidVM/DroidVM_3daccel_gfxstream/turnip/adreno-tools-drivers/turnip_workdir/android-ndk-r29/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-ar'
+c = ['ccache', '/root/gitrs/DroidVM/DroidVM_3daccel_gfxstream/turnip/adreno-tools-drivers/turnip_workdir/android-ndk-r29/toolchains/llvm/prebuilt/linux-x86_64/bin/aarch64-linux-android35-clang']
+cpp = ['ccache', '/root/gitrs/DroidVM/DroidVM_3daccel_gfxstream/turnip/adreno-tools-drivers/turnip_workdir/android-ndk-r29/toolchains/llvm/prebuilt/linux-x86_64/bin/aarch64-linux-android35-clang++', '-fno-exceptions', '-fno-unwind-tables', '-fno-asynchronous-unwind-tables', '--start-no-unused-arguments', '-static-libstdc++', '--end-no-unused-arguments']
+c_ld = '/root/gitrs/DroidVM/DroidVM_3daccel_gfxstream/turnip/adreno-tools-drivers/turnip_workdir/android-ndk-r29/toolchains/llvm/prebuilt/linux-x86_64/bin/ld.lld'
+cpp_ld = '/root/gitrs/DroidVM/DroidVM_3daccel_gfxstream/turnip/adreno-tools-drivers/turnip_workdir/android-ndk-r29/toolchains/llvm/prebuilt/linux-x86_64/bin/ld.lld'
+strip = '/root/gitrs/DroidVM/DroidVM_3daccel_gfxstream/turnip/adreno-tools-drivers/turnip_workdir/android-ndk-r29/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-strip'
+pkg-config = ['env', 'PKG_CONFIG_LIBDIR=/root/gitrs/DroidVM/DroidVM_3daccel_gfxstream/turnip/adreno-tools-drivers/turnip_workdir/android-ndk-r29/toolchains/llvm/prebuilt/linux-x86_64/bin/pkg-config', '/usr/bin/pkg-config']
+
+[host_machine]
+system = 'android'
+cpu_family = 'aarch64'
+cpu = 'armv8'
+endian = 'little'
